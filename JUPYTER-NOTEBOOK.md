@@ -34,6 +34,10 @@ IRkernel::installspec()
 
 IRkernel::installspec(user = FALSE)
 
+## NBCONVERT
+
+jupyter nbconvert --to <format> <name>.ipynb --no-prompt
+
 ## 참고
 
 http://yhzion.tistory.com/17
